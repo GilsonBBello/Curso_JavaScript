@@ -1,0 +1,107 @@
+/* Estilo geral para o corpo do site */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+/* Cabeçalho */
+/* Estitos gerais do cabeçalho */
+
+.cabecalho-site {
+    display: flex;
+    /* permite que os elementos dentro de um container 
+    sejam organizados de forma flexivel, permite ajustar o alinhamento e a 
+    distribuição de espaço */
+    
+    justify-content: space-between; /* Ajustar os itens nas extremidades */
+    align-items: center; /* Alinha os itens no centro vertical */
+    background-color: #333; /* Cor plano de fundo */
+    color: #fff; 
+    padding: 20px;
+}
+
+.cabecalho-site h1 {
+    margin: 0;
+}
+
+.cabecalho-site nav a {
+    text-decoration: none;
+    color: #f0f0f0;
+    margin-left: 20px;
+}
+
+
+
+/* Conteudo Principal */
+/* Estilo aplicados com conteúdo principal do site */
+
+.conteudo-principal {
+    display: flex;
+    flex-wrap: wrap; /* Permite que as seções quebrem linha */
+    justify-content: center;
+    gap: 20px; /* Espaços externos entre as seções */
+    padding: 20px;
+}
+
+.caixa-conteudo {
+    background-color: azure;
+    padding: 30px;
+    box-shadow: 5px 5px 10px #ccc;
+    border-radius: 10px;
+    flex: 1 1 300px;
+    text-align: justify;
+}
+
+.caixa-conteudo:hover {
+    background-color: beige;
+}
+
+
+.rodape-site {
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+
+@media screen and (max-width: 580px) {
+
+    .cabecalho-site {
+    flex-direction: column; /* Em telas menores o cabeçalho vai se empilhar*/
+    text-align: center;
+    }
+
+    .cabecalho-site nav {
+        margin-top: 10px;
+    }
+}
+
+.links:hover {
+    color: brown;
+    text-decoration: underline;
+    cursor: grab;
+}
+
+.botao {
+    background-color: dodgerblue;
+    color: azure;
+    font-weight: bold;
+    margin: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s box-shadow 0.3s;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao:hover {
+    background-color: royalblue;
+    text-align: center;
+    box-shadow: 1px 1px 5px #444;
+}

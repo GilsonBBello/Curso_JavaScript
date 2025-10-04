@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>O essencial de HTML e CSS</title>
+</head>
+
+<body>
+    <!-- Criando uma tag para representar cabeçalho -->
+    <header class="cabecalho-blog">
+        <div class="container">
+            <!-- A tag <nav> serve para indicar quando temos um bloco de links -->
+            <nav>
+                <a href="#">
+                    <h1>Blog do JavaScript</h1>
+                </a>
+                <ul>
+                    <li><a href="#"> Home </a></li>
+                    <li><a href="#"> Sobre </a></li>
+                    <li><a href="#"> Contato </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Agora vamos construir o coprpo do blog, com o conteúdo principal -->
+    <main class="conteudo-principal-blog">
+        <div class="container">
+            <div class="layout-blog">
+                <!-- Article -> define um conteúdo (post de blog, noticia, um comentário) -->
+                <article class="post">
+                    <h2>Entendendo a base da web: HTML e CSS</h2>
+                    <p><em>Publicado em 20 de setembro de 2025</em></p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla eligendi vel magnam corporis,
+                        dolorum omnis ad numquam iusto obcaecati officia excepturi dignissimos ea error deserunt non ut
+                        eum voluptate necessitatibus ratione. Vero eum obcaecati ratione culpa, quos deleniti similique
+                        at magni voluptate quisquam adipisci minima dolorem assumenda. Reiciendis sunt expedita nostrum
+                        mollitia unde odit eum optio dolorem repellendus? Minus eveniet temporibus vero tenetur,
+                        perferendis ea eligendi aliquam consequuntur minima? Blanditiis commodi illo fugiat recusandae
+                        voluptatum, autem consequuntur ad id sunt distinctio nostrum saepe, perspiciatis vero inventore
+                        dignissimos reiciendis laboriosam laborum hic expedita illum repellat adipisci voluptates. Odit
+                        nulla ullam dolorum!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae, deleniti? Quibusdam commodi
+                        praesentium, libero impedit excepturi ipsam enim reprehenderit unde dolorum aliquam,
+                        consequuntur veniam dolor iste nobis eum tenetur quidem provident earum? Provident reiciendis
+                        suscipit odit officia beatae laborum voluptas eveniet, nulla rem iste reprehenderit unde eos
+                        iusto exercitationem assumenda.</p>
+                </article>
+
+                <!-- Tag aside, conteúdo lateral -->
+                <aside class="barra-lateral">
+                    <h3>Post populares</h3>
+                    <ul>
+                        <li><a href="#">Guia completo de flexbox</a></li>
+                        <li><a href="#">Formulários com HTML5</a></li>
+                        <li><a href="#">Criando animações com CSS</a></li>
+                    </ul>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape-blog">
+        <div class="container">
+            <p>&copy; 2025 Blog JavaScript. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
