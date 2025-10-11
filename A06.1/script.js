@@ -45,6 +45,37 @@ function validarEmail() {
 }
 
 
+function confirmarSenha() {
+
+    const senhaInput = document.getElementById('senha')
+    const confirmSenhaInput = document.getElementById('confirmSenha')
+    const senha = senhaInput.value.trim();
+
+    const mensagemErroConfirmacao = document.getElementById('mensagemErroConfirmacao')
+
+    const confirmSenha = confirmSenhaInput.value.trim();
+
+    let senhaValida = false;
+    let confirmSenhaValida = false;
+
+    if (senha === confirmSenha) {
+        mensagemErroConfirmacao.textContent = "Senha conferem!"
+        mensagemErroConfirmacao.className = "mensagem-status sucesso"
+        senhaValida = true
+        confirmSenhaValida = true
+
+    } else if (senha.length < 6) {
+        mensagemErroConfirmacao.textContent = "A senha deve ter pelo menos 6 caracteres"
+        mensagemErroConfirmacao.className = "mensagem-status erro"
+
+    } else if (senha !== confirmSenha) {
+        mensagemErroConfirmacao.textContent = "As senhas não conferem"
+        mensagemErroConfirmacao.className = "mensagem-status erro"
+    }
+}
+
+
+
 //Passo 4: Fazer o envio do formulário e exibir um alerta de sucesso
     document.getElementById('cadastroForm').addEventListener('submit', function (event) {
         event.preventDefault();
