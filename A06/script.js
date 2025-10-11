@@ -13,6 +13,10 @@ function validarEmail () {
     const email = emailInput.value.trim() //.trim() remove espaços em branco
 
     //validação pra verificar se o formato de email está correto (@email.com)
+    //regex -> expressão regular
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    let isValido = false; //todo endereço de email que for digitado, vai ser invalido
+    //até que a validação acuse que ele é válido
 
 };
