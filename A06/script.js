@@ -5,4 +5,5 @@ function validarEmail () {
 
     // Passo 1: capturar os elementos do DOM (tela)
     const emailInput = document.getElementById('email')
+    
 };
