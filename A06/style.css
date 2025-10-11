@@ -55,13 +55,19 @@ button {
    
 }
 
+button:disabled {
+    cursor: not-allowed;
+}
+
 button:hover:enabled {
     background-color: dodgerblue;
     box-shadow: 1px 1px 5px #444;
+    cursor: pointer;
 }
 
 .mensagem-status {
     margin-top: 5px;
+    color: red;
     font-size: xx-small;
     height: 1.2em;
 }
