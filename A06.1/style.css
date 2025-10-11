@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    width: 350px;
+    box-shadow: 5px 5px 10px #ccc;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.input-group{
+    margin-bottom: 20px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* garante que o padding não aumente a largura total*/
+}
+
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* garante que o padding não aumente a largura total*/
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    background-color: #bbb;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s opacity 0.3s box-shadow 0.3s;
+   
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+button:hover:enabled {
+    background-color: dodgerblue;
+    box-shadow: 1px 1px 5px #444;
+    cursor: pointer;
+}
+
+.mensagem-status {
+    margin-top: 5px;
+    color: red;
+    font-size: xx-small;
+    height: 1.2em;
+}
+
+.erro {
+    color: red;
+    font-weight: bold;
+}
+
+.sucesso {
+    color: green;
+    font-weight: bold;
+}
