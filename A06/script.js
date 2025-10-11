@@ -1,7 +1,7 @@
 /* Função principal de validação que vai ser chamada pelo evento oninput do HTML */
 
 
-function validarEmail () {
+function validarEmail() {
 
     //Passo 1: capturar os elementos do DOM (tela)
     //cria uma variavel chamada emeilInput, acessa o documento .html e pega o elemento pelo id "email"
@@ -21,7 +21,7 @@ function validarEmail () {
 
     //Passo 3: aplicar as regras de validação
 
-    if(email == "") {
+    if (email == "") {
         //campo vazio: não é um erro, mas também não é válido pra continuar
         mensagemErro.textContent = "Digite seu e-mail para continuar."
         //limpar as classes de sucesso/erro
@@ -42,7 +42,22 @@ function validarEmail () {
 
     //interação com a tela: habilitar ou desabilitar o botão Enviar
     //btnEnviar.disabled = !isValido;
-
-   
-
 }
+
+
+//Passo 4: Fazer o envio do formulário e exibir um alerta de sucesso
+    document.getElementById('cadastroForm').addEventListener('submit', function (event) {
+        event.preventDefault();
+
+    //Se o botão Enviar estiver habilitado, significa que a validação passou
+    if (!document.getElementById('btnEnviar').disabled) {
+        alert('Cadatro enviado com sucesso: ' + document.getElementById('email').value)
+
+        //é aqui que fariamos uma chamada pra uma API, por exemplo
+
+    }
+})
+
+
+
+validarEmail()
