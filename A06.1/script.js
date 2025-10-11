@@ -58,6 +58,8 @@ function confirmarSenha() {
     let senhaValida = false;
     let confirmSenhaValida = false;
 
+
+
     if (senha === confirmSenha) {
         mensagemErroConfirmacao.textContent = "Senha conferem!"
         mensagemErroConfirmacao.className = "mensagem-status sucesso"
@@ -67,10 +69,14 @@ function confirmarSenha() {
     } else if (senha.length < 6) {
         mensagemErroConfirmacao.textContent = "A senha deve ter pelo menos 6 caracteres"
         mensagemErroConfirmacao.className = "mensagem-status erro"
+        senhaValida = false
+        confirmSenhaValida = false
 
     } else if (senha !== confirmSenha) {
         mensagemErroConfirmacao.textContent = "As senhas não conferem"
         mensagemErroConfirmacao.className = "mensagem-status erro"
+        senhaValida = false
+        confirmSenhaValida = false
     }
 }
 
@@ -92,3 +98,4 @@ function confirmarSenha() {
 
 
 validarEmail()
+confirmarSenha()

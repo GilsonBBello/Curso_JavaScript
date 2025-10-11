@@ -89,3 +89,7 @@ button:hover:enabled {
     color: green;
     font-weight: bold;
 }
+
+#senha {
+    margin-bottom: 10px;
+}
